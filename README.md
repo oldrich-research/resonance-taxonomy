@@ -1,8 +1,20 @@
 # A Formal Taxonomy of Physical Resonance Mechanisms
 
 Publication ID: `c4e7a85b-1459-4ea5-856a-43aa9e4e8e49`
-DOI: https://doi.org/10.5281/zenodo.pending
+DOI: https://doi.org/10.5281/zenodo.20563391
 Archive: https://github.com/oldrich-research/a-formal-taxonomy-of-physical-resonance-mechanisms-10c2c7e6
+
+## Repository status
+
+This is the canonical public archive and release surface for the Zenodo DOI above.
+
+The older repository `oldrich-research/formal-resonance-taxonomy` is a legacy source-package mirror created during the pre-Zenodo transport phase. It contains the RevTeX/PDF/arXiv-style source bundle, but this repository is the DOI-bearing canonical release.
+
+## Post-publication status note, 2026-06-24
+
+Follow-up work on latent-state observability / DATA-01 source-access semantics did not change the bounded taxonomy claim in this manuscript. It narrowed the downstream empirical-source route: no current local DATA-01 or source-family packet satisfies the later admissibility stack for empirical detector-source promotion.
+
+The paper should therefore be read as a bounded taxonomy/methods result over the audited 54-case corpus, not as evidence for a new universal resonance mechanism and not as an empirical detector-data claim.
 
 ## Claim
 
