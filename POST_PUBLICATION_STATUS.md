@@ -4,7 +4,7 @@ Date: 2026-06-24
 
 Canonical DOI: https://doi.org/10.5281/zenodo.20563391
 
-Canonical GitHub release: https://github.com/oldrich-research/a-formal-taxonomy-of-physical-resonance-mechanisms-10c2c7e6/releases/tag/v1.0
+Canonical GitHub release: https://github.com/oldrich-research/resonance-taxonomy/releases/tag/v1.0
 
 ## What changed after publication
 

@@ -2,7 +2,7 @@
 
 Publication ID: `c4e7a85b-1459-4ea5-856a-43aa9e4e8e49`
 DOI: https://doi.org/10.5281/zenodo.20563391
-Archive: https://github.com/oldrich-research/a-formal-taxonomy-of-physical-resonance-mechanisms-10c2c7e6
+Archive: https://github.com/oldrich-research/resonance-taxonomy
 
 ## Repository status
 
