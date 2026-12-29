@@ -16,6 +16,10 @@ Follow-up work on latent-state observability / DATA-01 source-access semantics d
 
 The paper should therefore be read as a bounded taxonomy/methods result over the audited 54-case corpus, not as evidence for a new universal resonance mechanism and not as an empirical detector-data claim.
 
+## Correction, December 2026
+
+Sections 6 and 7 of the manuscript below name a table of the 54 cases and its checksum. That file is not in the Zenodo record. A public table with 54 rows is in the [older repository](https://github.com/oldrich-research/formal-resonance-taxonomy/blob/ca276e39b844d40d85e19bc223765017745eab3f/supplement/54_case_public_supplement.tsv); its SHA-256 is `71a0d3c6e29966fc7f5fd89a3da61b4b969fdbb62e79993c49ef2735dc1d3441`, not the one quoted below, and we have not established that the two files are the same. The manuscript is kept as published.
+
 ## Claim
 
 # A Formal Taxonomy of Physical Resonance Mechanisms
@@ -287,8 +291,7 @@ Zhang, J., Hess, P. W., Kyprianidis, A., Becker, P., Lee, A., Smith, J., Pagano,
 
 ## Reproducibility
 
-1. Run scripts in the reproducibility directory.
-2. Compare outputs against MANIFEST evidence.
+There is no script to run. Read the table of 54 cases linked in the correction above and check each row against its cited source: governing object, resonance condition, observable, parameter packet and demotion test.
 
 ## License
 
